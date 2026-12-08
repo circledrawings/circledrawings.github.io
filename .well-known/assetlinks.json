@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.circledrawings.yardsalehelper",
+      "sha256_cert_fingerprints": [
+        "2A:24:06:A6:20:39:07:A0:9F:42:9A:B7:7D:16:BC:29:11:10:67:80:E6:C6:88:07:E7:B9:8B:B6:76:17:10:76"
+      ]
+    }
+  }
+]
